@@ -1,0 +1,6 @@
+hello {name},
+
+This is to inform you that you are attended {attended} hours when,you must have been attended for {required} hours.
+
+Regards,
+Hr Team

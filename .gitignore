@@ -1,0 +1,10 @@
+
+# Environment var
+.env
+
+#python cache
+__pycache__/
+*.pyc
+
+#Virtual Environment
+venv/
